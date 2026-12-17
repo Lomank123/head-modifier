@@ -1,0 +1,21 @@
+README.md
+  s_de723807b3fec5::t_f066e2edc62d31 31
+docs/plans/2026-07-10-headmod-header-injector.md
+  s_de723807b3fec5::t_60c35719865689 3,1293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6aa285d092254426ae210e37b91a2e92d5d27b53",
+  "prompts": {},
+  "sessions": {
+    "s_de723807b3fec5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73bcff12-0dd5-4fef-9d9d-63f7af2b6d23",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Lomank <lomank20022@gmail.com>"
+    }
+  }
+}
