@@ -1,6 +1,6 @@
 # HeadMod Header & Cookie Injector Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** Run this plan task by task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build a Manifest V3 Chrome extension that injects/modifies/removes HTTP request & response headers and cookies via a fast Svelte popup with enable/disable toggles and multiple profiles.
 
@@ -1290,7 +1290,7 @@ Load `dist/` via `chrome://extensions` → Developer mode → Load unpacked.
 ## Architecture
 
 `popup (Svelte)` → `chrome.storage.local` → `service worker` → `dNR rules`.
-See `docs/superpowers/specs/2026-07-10-headmod-header-injector-design.md`.
+See `docs/specs/2026-07-10-headmod-header-injector-design.md`.
 ```
 
 - [ ] **Step 2: Commit**

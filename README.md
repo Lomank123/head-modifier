@@ -28,4 +28,4 @@ Load `dist/` via `chrome://extensions` → Developer mode → Load unpacked.
 ## Architecture
 
 `popup (Svelte)` → `chrome.storage.local` → `service worker` → `dNR rules`.
-See `docs/superpowers/specs/2026-07-10-headmod-header-injector-design.md`.
+See `docs/specs/2026-07-10-headmod-header-injector-design.md`.
